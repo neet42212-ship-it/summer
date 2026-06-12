@@ -76,3 +76,18 @@ function printElements(array)
 }
 }
 printElements(array);
+//search the element
+function seaching(arrays,ele)
+{
+    for(let i=0; i<arrays.length; i++)
+{
+   
+   if(arrays[i]==ele) 
+   {
+    console.log("element found at index:" ,i); 
+   }
+}
+}
+let arrays=[2,8,95,367,9,5,0]
+seaching(arrays,8);
+seaching(arrays,904);
