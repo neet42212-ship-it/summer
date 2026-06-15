@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image</title>
+</head>
+<body>
+    <img src="" id="bulb" height="220px" width="200px">
+    <br>
+    <button id="btn" onclick="toggle()">turn on</button>
+</body>
+<script>
+    let isOn =false;
+    function toggle()
+    {
+        let bulb=document.querySelector("#bulb");
+        let btn=document.querySelector("#btn");
+        if(isOn)
+    {
+        bulb.src="";
+        btn.innerText="turn on bulb";
+    isOn=false ;
+    }
+    else
+    {
+        bulb.src="";
+        btn.innerText="turn off bulb";
+    isOn=true;
+
+  }
+    }
+</script>
+</html>
