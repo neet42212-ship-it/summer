@@ -6,9 +6,9 @@
     <title>image</title>
 </head>
 <body>
-    <img src="" id="bulb" height="220px" width="200px">
+    <img src="offbulb.jpg" id="bulb" height="220px" width="200px">
     <br>
-    <button id="btn" onclick="toggle()">turn on</button>
+    <button id="btn" onclick="toggle()">turn on bulb</button>
 </body>
 <script>
     let isOn =false;
@@ -18,14 +18,14 @@
         let btn=document.querySelector("#btn");
         if(isOn)
     {
-        bulb.src="";
-        btn.innerText="turn on bulb";
+        bulb.src="offbulb.jpg";
+        btn.innerText="turn off bulb";
     isOn=false ;
     }
     else
     {
-        bulb.src="";
-        btn.innerText="turn off bulb";
+        bulb.src="onbulb.jpg";
+        btn.innerText="turn on bulb";
     isOn=true;
 
   }
